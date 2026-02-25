@@ -1,0 +1,27 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Custom Slick Carousel Styles for Digital Deep-Sea Theme */
+.slick-dots li button:before {
+  color: rgba(0, 245, 255, 0.3) !important;
+  font-size: 8px !important;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #00F5FF !important;
+  opacity: 1 !important;
+}
+
+.slick-dots li button:hover:before {
+  color: #00F5FF !important;
+}
+
+/* Smooth transitions */
+.slick-slide {
+  transition: all 0.3s ease;
+}
+
+.slick-slide > div {
+  padding: 0 12px;
+}
